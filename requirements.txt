@@ -2,3 +2,4 @@ streamlit>=1.40,<2
 pandas>=2.0,<4
 requests>=2.31
 skyfield>=1.49
+plotly>=5.18
